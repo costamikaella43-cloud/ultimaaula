@@ -1,0 +1,57 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    background-color: rgb(192, 138, 241);
+    text-align: justify;
+}
+
+.bemvindo{
+    background-color: rgb(103, 103, 232);
+    display: flex; 
+    width: 100vw; 
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.bemvindo h1{
+    color:rgb(234, 176, 90) ;
+    padding: 12px;
+    text-shadow: black 4px 4px;
+}
+
+.bemvindo a button {
+    padding: 8px 18px; 
+    border-radius: 8px;
+    background-color: rgb(12, 101, 72);
+    color: rgb(235, 147, 39);
+
+}
+
+.main .img img{
+    max-width: 300px;
+    border-radius: 70%;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.main .text{
+    padding: 36px; 
+}
+
+.secundaria{
+    display: flex;
+    flex-direction: column; 
+    padding: 48px; 
+    align-items: center;
+}
